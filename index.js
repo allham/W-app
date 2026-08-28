@@ -29,24 +29,25 @@ search.addEventListener("click", ()=>{
 
         switch (json.weather[0].main){
             case "Clear":
-                image.src = "../Images/sunny.jpg";
+                image.src = "~/Desktop/Git/Weather/weathreApp/Images/sunny.jpg";
                 break;
             case "Rain":
-                image.src ="../Images/rain.avif";
+                image.src="~/Desktop/Git/Weather/weatherApp/Images/rain.avif";
                 break;
             case "Snow":
-                image.src ="../Images/snow.webp";
+                image.src ="~/Desktop/Git/Weather/weatherApp/Images/snow.webp";
                 break;
             case "Clouds":
-                image.src = "../Images/clouds.webp";
+                image.src = "~/Desktop/Git/Weather/weatherApp/Images/clouds.webp";
                 break;
             case "Mist":
-                image.src = "../Images/mist.avif";
+                image.src = "~/Desktop/Git/Weather/weatherApp/ˇImages/mist.avif";
                 break;
             case "Haze":
-                image.src = "../Images/haze.avif";
+                image.src = "~/Desktop/Git/Weather/weatherApp/Images/haze.avif";
                 break;
             default:
+                image.src = "~/Desktop/Git/Weather/weatherApp/Images/default.jpg";
        const container = document.querySelector(".container");
 const search = document.querySelector(".search-box button");
 const weatherBox = document.querySelector(".weather-box");
