@@ -29,25 +29,25 @@ search.addEventListener("click", ()=>{
 
         switch (json.weather[0].main){
             case "Clear":
-                image.src = "~/Desktop/Git/Weather/weathreApp/Images/sunny.jpg";
+                image.src = "/home/ali/Desktop/Git/Weather/weathreApp/Images/sunny.jpg";
                 break;
             case "Rain":
-                image.src="~/Desktop/Git/Weather/weatherApp/Images/rain.avif";
+                image.src="/home/ali/Desktop/Git/Weather/weatherApp/Images/rain.avif";
                 break;
             case "Snow":
-                image.src ="~/Desktop/Git/Weather/weatherApp/Images/snow.webp";
+                image.src ="/home/ali/Desktop/Git/Weather/weatherApp/Images/snow.webp";
                 break;
             case "Clouds":
-                image.src = "~/Desktop/Git/Weather/weatherApp/Images/clouds.webp";
+                image.src = "/home/ali/Desktop/Git/Weather/weatherApp/Images/clouds.webp";
                 break;
             case "Mist":
-                image.src = "~/Desktop/Git/Weather/weatherApp/ˇImages/mist.avif";
+                image.src = "/home/ali/Desktop/Git/Weather/weatherApp/ˇImages/mist.avif";
                 break;
             case "Haze":
-                image.src = "~/Desktop/Git/Weather/weatherApp/Images/haze.avif";
+                image.src = "/home/ali/Desktop/Git/Weather/weatherApp/Images/haze.avif";
                 break;
             default:
-                image.src = "~/Desktop/Git/Weather/weatherApp/Images/default.jpg";
+                image.src = "/home/ali/Desktop/Git/Weather/weatherApp/Images/default.jpg";
        const container = document.querySelector(".container");
 const search = document.querySelector(".search-box button");
 const weatherBox = document.querySelector(".weather-box");
