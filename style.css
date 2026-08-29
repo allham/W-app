@@ -12,7 +12,7 @@ body{
     align-items:center;
     justify-content:center;
     min-height:100dvh;
-    background:url("/Images/ermina-with-fox1.jpg");
+    background:url("Images/ermina-1.jpg");
     background-size:cover;
     background-position:center;
 }
