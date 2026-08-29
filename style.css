@@ -12,7 +12,7 @@ body{
     align-items:center;
     justify-content:center;
     min-height:100dvh;
-    background:url("Images/ermina-1.jpg");
+    background:url("/copy/Img/on-four-wheel4.jpg");
     background-size:cover;
     background-position:center;
 }
@@ -22,7 +22,7 @@ body{
     height:555px;
     background:rgba(255, 255, 255, 0.3);
     backdrop-filter:blur(1px);
-    border:solid 1px rgba(255, 255, 255, 0.6);
+    border:solid 1px rgba(255, 255, 255, 0.8);
     /* background:purple; */
     border-radius:16px;
     padding:20px;
@@ -115,7 +115,7 @@ body{
 }
 
 .weather-box .description{
-    color:snow;
+    color:darkblue;
     font-size:25px;
     font-weight:900;
     text-transform:capitalize;
