@@ -21,7 +21,7 @@ body{
     width:400px;
     height:555px;
     background:rgba(255, 255, 255, 0.3);
-    backdrop-filter:blur(0.5px);
+    backdrop-filter:blur(1px);
     border:solid 1px rgba(255, 255, 255, 0.2);
     /* background:purple; */
     border-radius:16px;
@@ -99,6 +99,7 @@ body{
 }
 .weather-box img{
     width:20%;
+    border-radius:5%;
 }
 .weather-box .temperature{
     position:relative;
@@ -171,6 +172,7 @@ body{
 
 .not-found img{
     width:65%;
+    border-radius:100px;
 }
 .not-found p{
     font-size:22px;
